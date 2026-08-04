@@ -1,4 +1,4 @@
-# OMSCS Distributed Spanning Tree Simulator
+# Distributed Spanning Tree Simulator
 
 Python simulator for distributed spanning-tree construction across network topologies.
 
