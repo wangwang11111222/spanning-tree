@@ -1,40 +1,22 @@
-# Local environments
-.env
-.venv/
-venv/
-env/
+# Minimal Python ignore list.
+#
+# This repository is an archive of topology fixtures (src/*.py) and converged
+# output logs (logs/*.log). Both are tracked deliberately, so *.py and *.log
+# must NOT be ignored.
+
+# Byte-compiled files
 __pycache__/
 *.py[cod]
 
-# IDE and OS files
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Editors and OS
 .idea/
 .vscode/
+*.swp
 .DS_Store
 Thumbs.db
-
-# Large or private data artifacts
-data/
-raw/
-raw_*/
-*.csv.bak
-*.sas7bdat
-*.h5
-*.hdf5
-*.parquet
-*.pkl
-*.pt
-*.pth
-*.mat
-*.zip
-*.rar
-*.7z
-*.ova
-*.mp4
-*.mov
-
-# Credentials and local notebooks
-*.key
-*.pem
-*token*
-*secret*
-*password*
